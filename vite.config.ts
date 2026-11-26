@@ -6,7 +6,7 @@ import { defineConfig } from 'vite';
 export default defineConfig(() => {
   return {
     plugins: [react(), tailwindcss()],
-    base: '/Data_Cont/', // <--- BỔ SUNG DÒNG NÀY VÀO ĐÂY
+    base: '/NhaplieuCont/', // <--- BỔ SUNG DÒNG NÀY VÀO ĐÂY
     resolve: {
       alias: {
         '@': path.resolve(__dirname, '.'),
