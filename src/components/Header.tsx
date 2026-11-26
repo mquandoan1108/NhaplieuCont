@@ -66,7 +66,7 @@ export const Header: React.FC<HeaderProps> = ({
   return (
     <header className="sticky top-0 z-30 bg-slate-900 text-white shadow-md">
       {/* Top Bar Zone: 1-row layout */}
-      <div className="max-w-5xl mx-auto px-4 h-16 flex items-center justify-between">
+      <div className="max-w-5xl mx-auto px-4 min-h-16 py-1.5 flex items-center justify-between gap-2">
         {/* Brand Zone */}
         <div className="flex items-center gap-2.5">
           <div className="w-9 h-9 rounded-lg bg-blue-600 flex items-center justify-center text-white shadow-sm shrink-0">
@@ -76,8 +76,11 @@ export const Header: React.FC<HeaderProps> = ({
             <h1 className="text-base font-bold leading-tight tracking-tight">
               Nhật Ký Xe Container
             </h1>
-            <p className="text-[11px] text-slate-300">
+            <p className="text-[11px] text-slate-300 leading-tight">
               Đội xe 27 đầu kéo · {isManager ? 'Chế độ Quản lý' : 'Dành cho Lái xe'}
+            </p>
+            <p className="text-[10px] text-emerald-400/90 font-medium tracking-wide leading-tight mt-0.5">
+              Phát triển bởi Minh Quan Doan
             </p>
           </div>
         </div>
